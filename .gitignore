@@ -1,0 +1,26 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.hprof
+
+# Keep the wrapper jar (small, required to build)
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine settings and signing material
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# Editors / OS
+.idea/
+*.iml
+.DS_Store
+
+# Logs written by scripts/build-termux.sh (gradle-guard)
+build-*.log
